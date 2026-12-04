@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Алексей%20Ефимов&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20→%20Data%20Engineer%20·%20Java%20Backend&descAlignY=60&descSize=16" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Алексей%20Ефимов&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%2F%20Data%20Engineer&descAlignY=60&descSize=16" alt="header" />
 </p>
 
 <h1 align="center">Привет, я Алексей 👋</h1>
-<h3 align="center">Data Analyst → Data Engineer · Python · SQL · Java · C#</h3>
+<h3 align="center">Data Analyst / Data Engineer · SQL · Python · PostgreSQL</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=A%2FB-tests+%7C+statistics+%7C+SQL;Building+ETL+pipelines;Java+%7C+Spring+Boot;C%23+%7C+.NET;ESP32+%26+Arduino+enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=SQL+%7C+Product+metrics;A%2FB+tests+%7C+DataLens;ETL+%7C+PostgreSQL+%7C+Docker" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -20,44 +20,24 @@
 - 🎓 Студент **Московского Политеха**, направление «Разработка и интеграция бизнес-приложений»
 - 📊 Анализирую данные: очищаю «грязные» выгрузки, считаю продуктовые метрики, провожу **A/B-тесты**.
   Не останавливаюсь на p-value — проверяю корректность эксперимента, размер эффекта и артефакты в данных
-- 🔧 Двигаюсь в **Data Engineering**: ETL-пайплайны, хранилища, оркестрация
+- 🔧 В проектах по **Data Engineering** собираю данные из API и приложений, проверяю качество, загружаю в PostgreSQL и веду журнал запусков
 - ☕ Изучаю **Java-бэкенд** на Spring Boot — два сервиса уже в портфолио
 - 🟣 Пишу на **C# / .NET** — командный проект с другом в работе
-- 🏦 Участвовал в хакатоне **Альфа-Банка «Альфа-Будущее»**: данные, AI-ассистент и сервис на .NET
+- 🏦 Участвовал в хакатоне **Альфа-Банка «Альфа-Будущее»**: данные и сервис на .NET
 - 🤖 Для души — железо на **ESP32 и Arduino**
-- 📍 Москва
-
-## 📌 Сводка
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Проектов-21-2c5364?style=for-the-badge" alt="Проектов" />
-  <img src="https://img.shields.io/badge/Аналитика-14-58A6FF?style=for-the-badge" alt="Аналитика" />
-  <img src="https://img.shields.io/badge/Data_Engineering-2-017CEE?style=for-the-badge" alt="Data Engineering" />
-  <img src="https://img.shields.io/badge/Разработка-4-6DB33F?style=for-the-badge" alt="Разработка" />
-  <img src="https://img.shields.io/badge/Хакатоны-1-EF3124?style=for-the-badge" alt="Хакатоны" />
-</p>
-
-**Языки — в скольких проектах использую:**
-
-```text
-Python / Jupyter  ███████████░░░░░░░░░  11
-SQL               █████████░░░░░░░░░░░   9
-Docker            ███░░░░░░░░░░░░░░░░░   3
-Java              ██░░░░░░░░░░░░░░░░░░   2
-C++               ██░░░░░░░░░░░░░░░░░░   2
-C#                ██░░░░░░░░░░░░░░░░░░   2
-```
+- 📍 Москва · открыт к стажировкам и junior-позициям в аналитике данных и Data Engineering
 
 ## 🏆 Лучшие проекты
 
 | Проект | Задача | Что нашёл / сделал |
 |---|---|---|
-| **[A/B-тест платёжной воронки](https://github.com/EfimovAN18/ab-payment-funnel-test)** | Внедрять ли новую воронку оплаты | Конверсия упала с 29,5% до 18,4%. Нашёл перекос групп (SRM) и перелом в середине теста — вероятный технический сбой |
+| **[A/B-тест платёжной воронки](https://github.com/EfimovAN18/ab-payment-funnel-test)** | Внедрять ли новую воронку оплаты | Конверсия снизилась с **29,5% до 18,4%**. Нашёл перекос групп (SRM) и дату, после которой разошлись метрики |
 | **[Длительность госпитализации](https://github.com/EfimovAN18/hospital-stay-analysis)** | Что влияет на срок лечения, 120 тыс. госпитализаций | Разница 3,5 дня между плановыми и экстренными пациентами оказалась артефактом одного отделения: без него — 0,7 дня |
 | **[Туризм в регионах РФ](https://github.com/EfimovAN18/russia-tourism-analysis)** | Рынок турпакетов и средств размещения, 2018–2023 | Нашёл двойной учёт регионов в данных Росстата. Москва — 55% рынка турпакетов |
 | **[Яндекс Афиша](https://github.com/EfimovAN18/yandex-afisha-analytics)** | Анализ спроса на мероприятия | SQL + pandas + статистика и [дашборд в DataLens](https://datalens.yandex/so3p8ie2vmy6b/) |
-| 🆕 **[Курсы валют ЦБ РФ](https://github.com/EfimovAN18/cbr-rates-collector)** | Ежедневный сбор курсов и аналитика по API | Идемпотентная загрузка по расписанию, догрузка истории, журнал загрузок; динамика, статистика и конвертация через REST |
-| 🆕 **[Сервис коротких ссылок](https://github.com/EfimovAN18/url-shortener)** | Сокращатель ссылок с аналитикой переходов | Статистика по дням, браузерам и источникам, кэш Caffeine, срок жизни ссылок, ошибки по RFC 9457 |
+| **[Когортный анализ благотворителей](https://github.com/EfimovAN18/aif-donors-cohort-analysis)** | Как меняется активность и удержание доноров | Посчитал MAU, retention, средний чек и LTV. Сгруппировал данные на уровне заказа, чтобы не задвоить суммы пожертвований |
+| **[Orders Data Lab](https://github.com/EfimovAN18/orders-data-lab)** | ETL заказов интернет-магазина на синтетических данных | Согласованный снимок заказов, проверки качества, атомарное обновление аналитической БД и SQL-отчёт по выручке |
+| **[Курсы валют ЦБ РФ](https://github.com/EfimovAN18/cbr-rates-collector)** | Ежедневный сбор курсов и аналитика по API | Идемпотентная загрузка по расписанию, догрузка истории, журнал загрузок; динамика, статистика и конвертация через REST |
 
 ## 💻 Стек
 
@@ -164,8 +144,7 @@ REST API · JPA · миграции · кэширование · планиро�
 | Проект | Что внутри | Стек |
 |---|---|---|
 | 🆕 [cbr-rates-collector](https://github.com/EfimovAN18/cbr-rates-collector) | Ежедневная загрузка курсов ЦБ РФ в PostgreSQL: расписание, догрузка истории, журнал загрузок, аналитика по REST API | Java 21, Spring Boot, PostgreSQL, Flyway, Docker |
-| [orders-data-lab](https://github.com/EfimovAN18/orders-data-lab) | Работа с данными заказов | Python |
-| 🔜 ETL-пайплайн | Загрузка, очистка и витрины данных по расписанию | Airflow, PostgreSQL, ClickHouse, Docker |
+| [orders-data-lab](https://github.com/EfimovAN18/orders-data-lab) | ETL заказов: согласованный снимок, проверки качества, атомарное обновление аналитической БД, журнал запусков и SQL-отчёт | Python, FastAPI, SQLAlchemy, PostgreSQL, Docker Compose |
 
 ### ⚙️ Разработка
 
@@ -180,7 +159,7 @@ REST API · JPA · миграции · кэширование · планиро�
 
 | Проект | Что внутри | Моя роль | Стек |
 |---|---|---|---|
-| 🆕 [LoanAI](https://github.com/EfimovAN18/LoanAI) | «Умный кредитный кабинет предпринимателя» — кейс Альфа-Банка на хакатоне «Альфа-Будущее» | Данные, AI-ассистент по кредитам, сервис People (клиенты, компании, сотрудники банка) | C#, .NET 8 |
+| 🆕 [LoanAI](https://github.com/EfimovAN18/LoanAI) | «Умный кредитный кабинет предпринимателя» — кейс Альфа-Банка на хакатоне «Альфа-Будущее» | Данные и сервис People (клиенты, компании, сотрудники банка) | C#, .NET 8 |
 
 ## 📈 GitHub-статистика
 
