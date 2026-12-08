@@ -11,12 +11,10 @@
 
 <p align="center">
   <a href="https://t.me/EfimovAN18"><img src="https://img.shields.io/badge/Telegram-@EfimovAN18-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="mailto:a.efimov.06@mail.ru"><img src="https://img.shields.io/badge/Email-a.efimov.06@mail.ru-005FF9?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
+  <a href="mailto:a.efimov.06@mail.ru"><img src="https://img.shields.io/badge/Email-a_efimov.06@mail.ru-005FF9?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=EfimovAN18&amp;label=Views&amp;color=1d4ed8&amp;style=flat-square" alt="Просмотры профиля" />
-</p>
+
 
 ## 💫 Обо мне
 
