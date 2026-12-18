@@ -1,182 +1,92 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Алексей%20Ефимов&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%2F%20Data%20Engineer&descAlignY=60&descSize=16" alt="header" />
-</p>
+# Алексей Ефимов
 
-<h1 align="center">Привет, я Алексей 👋</h1>
-<h3 align="center">Data Analyst / Data Engineer · SQL · Python · PostgreSQL</h3>
+**Data Analyst / Data Engineer — ищу стажировку**  
+Python · SQL · PostgreSQL · Аналитика данных · ETL
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=SQL+%7C+Product+metrics;A%2FB+tests+%7C+DataLens;ETL+%7C+PostgreSQL+%7C+Docker" alt="Typing SVG" />
-</p>
+Москва · студент Московского Политеха, направление «Разработка и интеграция бизнес-приложений».
 
-<p align="center">
-  <a href="https://t.me/EfimovAN18"><img src="https://img.shields.io/badge/Telegram-@EfimovAN18-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="mailto:a.efimov.06@mail.ru"><img src="https://img.shields.io/badge/Email-a_efimov.06@mail.ru-005FF9?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
-</p>
+В учебных и личных проектах очищаю данные, рассчитываю продуктовые метрики, проверяю статистические гипотезы и разрабатываю загрузки данных. Уделяю внимание корректности экспериментов, уровню агрегации, повторным запускам ETL и проверкам качества.
 
+[Telegram: @EfimovAN18](https://t.me/EfimovAN18) · [Email: a_efimov06@mail.ru](mailto:a_efimov06@mail.ru)
 
+## Избранные проекты
 
-## 💫 Обо мне
+### [A/B-тест платёжной воронки](https://github.com/EfimovAN18/ab-payment-funnel-test) · Data Analyst
 
-- 🎓 Студент **Московского Политеха**, направление «Разработка и интеграция бизнес-приложений»
-- 📊 Анализирую данные: очищаю «грязные» выгрузки, считаю продуктовые метрики, провожу **A/B-тесты**.
-  Не останавливаюсь на p-value — проверяю корректность эксперимента, размер эффекта и артефакты в данных
-- 🔧 В проектах по **Data Engineering** собираю данные из API и приложений, проверяю качество, загружаю в PostgreSQL и веду журнал запусков
-- ☕ Изучаю **Java-бэкенд** на Spring Boot — два сервиса уже в портфолио
-- 🟣 Пишу на **C# / .NET** — командный проект с другом в работе
-- 🏦 Участвовал в хакатоне **Альфа-Банка «Альфа-Будущее»**: данные и сервис на .NET
-- 🤖 Для души — железо на **ESP32 и Arduino**
-- 📍 Москва · открыт к стажировкам и junior-позициям в аналитике данных и Data Engineering
+Проверил корректность эксперимента на учебной выборке из **3 066 участников**: сроки, пересечения групп и распределение трафика. Рассчитал конверсию, выручку на участника и доверительные интервалы.
 
-## 🏆 Лучшие проекты
+- Конверсия в выборке: **29,5% в A и 18,4% в B**, разность B − A — **−11,1 п. п.**
+- Обнаружил несоответствие размеров групп плановому распределению 50/50 — **SRM, p = 0,019**.
+- Выделил расхождение метрик у пользователей, пришедших с 6 июня. Причинный вывод требует проверки распределения трафика и логирования; технический сбой остаётся гипотезой.
 
-| Проект | Задача | Что нашёл / сделал |
-|---|---|---|
-| **[A/B-тест платёжной воронки](https://github.com/EfimovAN18/ab-payment-funnel-test)** | Внедрять ли новую воронку оплаты | Конверсия снизилась с **29,5% до 18,4%**. Нашёл перекос групп (SRM) и дату, после которой разошлись метрики |
-| **[Длительность госпитализации](https://github.com/EfimovAN18/hospital-stay-analysis)** | Что влияет на срок лечения, 120 тыс. госпитализаций | Разница 3,5 дня между плановыми и экстренными пациентами оказалась артефактом одного отделения: без него — 0,7 дня |
-| **[Туризм в регионах РФ](https://github.com/EfimovAN18/russia-tourism-analysis)** | Рынок турпакетов и средств размещения, 2018–2023 | Нашёл двойной учёт регионов в данных Росстата. Москва — 55% рынка турпакетов |
-| **[Яндекс Афиша](https://github.com/EfimovAN18/yandex-afisha-analytics)** | Анализ спроса на мероприятия | SQL + pandas + статистика и [дашборд в DataLens](https://datalens.yandex/so3p8ie2vmy6b/) |
-| **[Когортный анализ благотворителей](https://github.com/EfimovAN18/aif-donors-cohort-analysis)** | Как меняется активность и удержание доноров | Посчитал MAU, retention, средний чек и LTV. Сгруппировал данные на уровне заказа, чтобы не задвоить суммы пожертвований |
-| **[Orders Data Lab](https://github.com/EfimovAN18/orders-data-lab)** | ETL заказов интернет-магазина на синтетических данных | Согласованный снимок заказов, проверки качества, атомарное обновление аналитической БД и SQL-отчёт по выручке |
-| **[Курсы валют ЦБ РФ](https://github.com/EfimovAN18/cbr-rates-collector)** | Ежедневный сбор курсов и аналитика по API | Идемпотентная загрузка по расписанию, догрузка истории, журнал загрузок; динамика, статистика и конвертация через REST |
+**Стек:** Python, pandas, NumPy, SciPy, Matplotlib.  
+[Ноутбук с расчётами и результатами](https://github.com/EfimovAN18/ab-payment-funnel-test/blob/main/notebooks/ab_test_analysis.ipynb)
 
-## 💻 Стек
+### [Длительность госпитализации](https://github.com/EfimovAN18/hospital-stay-analysis) · Data Analyst
 
-### 🧑‍💻 Языки
+Исследовал **120 846 госпитализаций** после удаления **4 415 полных дубликатов**. Провёл EDA, проверку гипотез и сравнение групп с учётом состава отделений.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+- Разница средних между плановыми и экстренными госпитализациями — **3,47 дня**; после исключения отделения суточного наблюдения — **0,68 дня**.
+- Показал, насколько итоговое сравнение зависит от состава выборки. Дополнял p-value размером различия и доверительным интервалом.
 
-### 📊 Анализ данных и статистика
+**Стек:** Python, pandas, NumPy, SciPy, Matplotlib.  
+[Ноутбук с сохранёнными результатами](https://github.com/EfimovAN18/hospital-stay-analysis/blob/main/notebooks/hospital_analysis.ipynb) · Для повторного расчёта нужен исходный CSV из материалов курса.
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![statsmodels](https://img.shields.io/badge/statsmodels-4051B5?style=for-the-badge&logo=python&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![DataLens](https://img.shields.io/badge/Yandex_DataLens-FC3F1D?style=for-the-badge&logo=yandex&logoColor=white)
+### [Orders Data Lab](https://github.com/EfimovAN18/orders-data-lab) · Data Engineer
 
-A/B-тесты · SRM · z- и t-тесты · Манн — Уитни · бутстреп · доверительные интервалы · когортный анализ
+Собрал полный путь данных: **FastAPI → база приложения PostgreSQL / SQLite → ETL → аналитическое хранилище SQLite → SQL-отчёт**. Демонстрационные данные синтетические.
 
-### 🔧 Data Engineering
+- Реализовал согласованный полный снимок, сохранение JSONL, проверки ключей, статусов и денежных сумм, атомарное обновление измерений и фактов, журнал запусков.
+- Подготовил SQL-расчёты выручки, среднего чека и повторных покупок, выгрузки CSV и HTML-отчёт. В сохранённом демо — **600 заказов, из них 477 оплаченных**.
+- В тестах предусмотрены повторный запуск, отмена заказа и сохранение последнего корректного снимка при ошибке. CI настроен для проверок с SQLite и PostgreSQL.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)
-![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+**Стек:** Python, SQL, FastAPI, SQLAlchemy, PostgreSQL, SQLite, pytest, Docker Compose, GitHub Actions.  
+[ETL](https://github.com/EfimovAN18/orders-data-lab/tree/main/orders_lab/pipeline) · [Демо-метрики](https://github.com/EfimovAN18/orders-data-lab/blob/main/docs/demo-report/metrics.json) · [Тесты ETL](https://github.com/EfimovAN18/orders-data-lab/blob/main/tests/test_pipeline.py)
 
-ETL / ELT · моделирование хранилищ · оркестрация пайплайнов · качество данных
+### [Сборщик курсов ЦБ РФ](https://github.com/EfimovAN18/cbr-rates-collector) · Data Engineer
 
-### ☕ Java
+Разработал сервис загрузки курсов из XML API ЦБ РФ в PostgreSQL с аналитикой через REST API.
 
-![Java](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge&logo=java&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+- Реализовал загрузку по расписанию и догрузку истории, транзакционную запись курсов и защиту от повторной вставки по паре «валюта — дата».
+- Добавил журнал загрузок со статусами `SUCCESS`, `SKIPPED`, `FAILED`, миграции Flyway и API для динамики, статистики и конвертации валют.
+- Подготовил тесты парсера и расчётов, интеграционный тест API с подменой источника данных и workflow сборки в GitHub Actions.
 
-REST API · JPA · миграции · кэширование · планировщик задач · тесты · CI в GitHub Actions
+**Стек:** Java 21, Spring Boot, PostgreSQL, Flyway, JUnit, Docker Compose.  
+[Загрузка и расписание](https://github.com/EfimovAN18/cbr-rates-collector/tree/main/src/main/java/ru/efimov/rates/load) · [Интеграционный тест](https://github.com/EfimovAN18/cbr-rates-collector/blob/main/src/test/java/ru/efimov/rates/web/RatesApiIntegrationTest.java)
 
-### 🟣 C# / .NET
+## Практические примеры SQL и ETL
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+### [Checkout Funnel](https://github.com/EfimovAN18/checkout-funnel) — последовательная SQL-воронка
 
-### ⚙️ C++ и инструменты
+Построил воронку «просмотр → корзина → оформление → покупка» на **12 000 синтетических сессий**. SQL учитывает строгий порядок событий внутри сессии и рассчитывает конверсии отдельно для desktop и mobile.
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+- Наибольший разрыв — **16,94 п. п.** на переходе «корзина → оформление»: **76,15% для desktop против 59,21% для mobile**.
+- Подготовил генератор с фиксированным seed и выгрузку метрик в CSV. Различия заложены в сценарий генерации; результат демонстрирует метод анализа.
 
-### 🤖 Железо
+**Стек:** Python, SQL, SQLite.  
+[SQL-запрос](https://github.com/EfimovAN18/checkout-funnel/blob/main/sql/funnel.sql) · [Результаты](https://github.com/EfimovAN18/checkout-funnel/blob/main/funnel.csv)
 
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+### [Orders Warehouse](https://github.com/EfimovAN18/orders-warehouse) — инкрементальная загрузка заказов
 
-## 🚀 Все проекты
+Реализовал локальный ETL **CSV → SQLite → SQL-витрина** на синтетических данных. Новая версия заказа применяется только при увеличении `revision`.
 
-### 🧪 A/B-тесты и проверка гипотез
+- Повторная загрузка двух демонстрационных пакетов даёт **0 изменений** и не создаёт дубликатов.
+- Добавил валидацию и отдельную транзакцию на каждый CSV: ошибка откатывает изменения этого файла.
+- Витрина считает выручку по актуальным статусам: отмена заказа исключает его сумму из выручки за исходную дату. Деньги хранятся целыми сотыми долями валюты.
 
-| Проект | Что внутри | Стек |
-|---|---|---|
-| [ab-payment-funnel-test](https://github.com/EfimovAN18/ab-payment-funnel-test) | A/B-тест платёжной воронки: SRM, кумулятивные метрики, z-тест, бутстреп | pandas, SciPy |
-| [recommendation-ab-test-analysis](https://github.com/EfimovAN18/recommendation-ab-test-analysis) | Дизайн и анализ A/B-теста рекомендательного алгоритма | pandas, statsmodels |
-| [sql-metrics-and-ab-testing](https://github.com/EfimovAN18/sql-metrics-and-ab-testing) | Активность пользователей Яндекс Книг и A/B-тест интерфейса | SQL, pandas |
-| [hospital-stay-analysis](https://github.com/EfimovAN18/hospital-stay-analysis) | Длительность госпитализации: EDA и три гипотезы | pandas, SciPy |
-| [russia-tourism-analysis](https://github.com/EfimovAN18/russia-tourism-analysis) | Туризм в регионах РФ: очистка данных Росстата, EDA, гипотезы | pandas, SciPy |
-| [gofast-business-hypotheses](https://github.com/EfimovAN18/gofast-business-hypotheses) | Бизнес-гипотезы сервиса аренды самокатов | pandas, SciPy |
+**Стек:** Python, SQL, SQLite.  
+[Загрузчик](https://github.com/EfimovAN18/orders-warehouse/blob/main/warehouse.py) · [Схема и витрина](https://github.com/EfimovAN18/orders-warehouse/blob/main/schema.sql)
 
-### 📊 Исследовательский анализ
+## Ещё по аналитике
 
-| Проект | Что внутри | Стек |
-|---|---|---|
-| [yandex-afisha-analytics](https://github.com/EfimovAN18/yandex-afisha-analytics) | Спрос в Яндекс Афише + дашборд | SQL, pandas, DataLens |
-| [road-accidents-analysis](https://github.com/EfimovAN18/road-accidents-analysis) | ДТП в Кировской и Московской областях: качество данных, динамика | pandas |
-| [game-industry-preprocessing](https://github.com/EfimovAN18/game-industry-preprocessing) | Предобработка данных о видеоиграх 2000–2013 | pandas |
+- **[Яндекс Афиша](https://github.com/EfimovAN18/yandex-afisha-analytics)** — SQL-датасет, исследование спроса в Python и [дашборд в DataLens](https://datalens.yandex/so3p8ie2vmy6b/) с выручкой, заказами и сегментами.
+- **[Когортный анализ благотворителей](https://github.com/EfimovAN18/aif-donors-cohort-analysis)** — SQL-запросы для MAU, retention, среднего чека и LTV за наблюдаемый период. Использовал CTE и оконные функции, агрегировал суммы на уровне заказа для исключения повторного учёта.
 
-### 🗄️ SQL
+## Навыки, применённые в проектах
 
-| Проект | Что внутри |
-|---|---|
-| [aif-donors-cohort-analysis](https://github.com/EfimovAN18/aif-donors-cohort-analysis) | Когортный анализ благотворителей фонда: MAU, Retention, средний чек, LTV |
-| [hhru-analyst-job-market-analysis](https://github.com/EfimovAN18/hhru-analyst-job-market-analysis) | Вакансии аналитиков на hh.ru |
-| [donorsearch-data-analysis](https://github.com/EfimovAN18/donorsearch-data-analysis) | Активность доноров и планирование донаций |
-| [darkwood-secrets-sql-analysis](https://github.com/EfimovAN18/darkwood-secrets-sql-analysis) | Монетизация и внутриигровые покупки |
-| [real-estate-market-analysis](https://github.com/EfimovAN18/real-estate-market-analysis) | Рынок недвижимости Петербурга и Ленобласти |
-
-### 🔧 Data Engineering
-
-| Проект | Что внутри | Стек |
-|---|---|---|
-| 🆕 [cbr-rates-collector](https://github.com/EfimovAN18/cbr-rates-collector) | Ежедневная загрузка курсов ЦБ РФ в PostgreSQL: расписание, догрузка истории, журнал загрузок, аналитика по REST API | Java 21, Spring Boot, PostgreSQL, Flyway, Docker |
-| [orders-data-lab](https://github.com/EfimovAN18/orders-data-lab) | ETL заказов: согласованный снимок, проверки качества, атомарное обновление аналитической БД, журнал запусков и SQL-отчёт | Python, FastAPI, SQLAlchemy, PostgreSQL, Docker Compose |
-
-### ⚙️ Разработка
-
-| Проект | Что внутри | Стек |
-|---|---|---|
-| 🆕 [url-shortener](https://github.com/EfimovAN18/url-shortener) | Сервис коротких ссылок: алиасы, срок жизни, редирект с аналитикой переходов, кэш, Swagger UI | Java 21, Spring Boot, PostgreSQL, Caffeine, Docker |
-| [cpp-task-manager](https://github.com/EfimovAN18/cpp-task-manager) | Консольный менеджер задач: приоритеты, дедлайны, поиск, сохранение, тесты | C++17, CMake, CTest |
-| [cpp-calculator](https://github.com/EfimovAN18/cpp-calculator) | Калькулятор | C++ |
-| [Education-center](https://github.com/EfimovAN18/Education-center) | Командный проект: система учебного центра (в разработке) | C#, .NET |
-
-### 🏦 Хакатоны
-
-| Проект | Что внутри | Моя роль | Стек |
-|---|---|---|---|
-| 🆕 [LoanAI](https://github.com/Mihagan12pro/LoanAI) | Кредитный кабинет для малого бизнеса, командный проект хакатона «Альфа-Будущее» | Написал генератор синтетических данных и подготовил SQL-витрины для дашборда в Metabase. Разработал сервис People и интегрировал кредитного помощника с JWT-авторизацией | Python, PostgreSQL, Metabase, C# / .NET 8 |
-
-## 📈 GitHub-статистика
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=EfimovAN18&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EfimovAN18&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=EfimovAN18&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=EfimovAN18&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer" />
-</p>
+| Область | Инструменты и задачи |
+| --- | --- |
+| SQL | PostgreSQL, SQLite, JOIN, CTE, оконные функции, агрегации, витрины |
+| Аналитика | Python, pandas, NumPy, SciPy, Matplotlib, Jupyter, DataLens; EDA, воронки, когортный анализ, A/B-тесты, SRM, доверительные интервалы, бутстреп |
+| Data Engineering | ETL, полные снимки и инкрементальные обновления, идемпотентность, транзакции, проверки качества, JSONL / CSV, журналирование |
+| Разработка и проверка | Git, Docker Compose, GitHub Actions, pytest; FastAPI / SQLAlchemy, Java / Spring Boot, Flyway, JUnit |
